@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "db-agent": {
+      "url": "http://localhost:3000/mcp",
+      "headers":{
+         "X-API-Key": "key1"
+      }
+    }
+  }
+}
